@@ -1,3 +1,5 @@
 nginx-webdav.conf
 admin/.htpasswd
 *.zip
+
+# Cloudflare Pages auto-deploy verification

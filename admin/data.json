@@ -1,0 +1,642 @@
+{
+  "site": {
+    "title": "虎贲网络 · 外贸独立站模板中心",
+    "brand": "虎贲网络",
+    "domain": "https://www.hubensite.xyz",
+    "logo": "assets/logo.png",
+    "hero_prefix": "外贸独立站 ",
+    "hero_highlight": "模板中心",
+    "hero_sub": "精选 42 套外贸商城版式，覆盖服装、美妆、家居、数码、食品等主流品类。选定风格后，由虎贲网络替换为您的品牌文案与产品图片，快速交付可上线的独立站。",
+    "stats": [
+      {
+        "value": "42",
+        "label": "精选模板"
+      },
+      {
+        "value": "12+",
+        "label": "行业分类"
+      },
+      {
+        "value": "1对1",
+        "label": "定制交付"
+      }
+    ],
+    "footer_text": "© 2026 虎贲网络 · 外贸独立站建站服务",
+    "seo_keywords": "外贸独立站模板,外贸建站,独立站模板,虎贲网络",
+    "seo_description": "虎贲网络提供 42 套外贸独立站模板，按客户品牌定制文案、图片与配色，快速交付上线。",
+    "contact": {
+      "wechat": "",
+      "qq": "",
+      "email": "",
+      "phone": "",
+      "whatsapp": ""
+    }
+  },
+  "banners": [
+    {
+      "id": "b1",
+      "title": "按您的品牌，定制专属外贸独立站",
+      "subtitle": "选定版式后，替换文案、产品图与品牌色，快速交付可上线的独立站。",
+      "button_text": "了解定制流程",
+      "link": "service.html",
+      "image": "assets/images/71.jpg",
+      "enabled": 1,
+      "sort": 1
+    },
+    {
+      "id": "b2",
+      "title": "42 套精选商城版式 · 覆盖 12+ 行业",
+      "subtitle": "服装、美妆、家居、数码、食品、珠宝等主流外贸品类均有对应风格。",
+      "button_text": "浏览全部模板",
+      "link": "index.html",
+      "image": "assets/images/69.jpg",
+      "enabled": 1,
+      "sort": 2
+    }
+  ],
+  "posts": [
+    {
+      "slug": "how-to-choose-foreign-trade-template",
+      "title": "如何选择适合的外贸独立站模板",
+      "category": "建站指南",
+      "excerpt": "从目标市场、产品类目、加载速度和后期维护四个维度，帮你快速锁定合适的独立站版式。",
+      "content": "## 先看产品类目\n\n服装、美妆、家居和数码类目的展示重点不同。服装类需要大图与色卡切换，数码类更强调参数表与规格筛选。\n\n> 建议先看你所在行业的成功独立站，记下页面结构与信息层级。\n\n## 再看目标市场\n\n- 欧美市场：偏好留白充足、排版简洁、信任标识清晰\n- 新兴市场：更看重促销信息与价格对比\n\n## 最后看性能与维护\n\n模板不是越花哨越好。首屏加载速度、移动端适配、图片压缩与 SEO 基础项，直接影响询盘转化率。\n\n**虎贲网络** 可按您选定的版式独立开发，替换为品牌文案与产品图片，交付后易于维护。",
+      "cover": "assets/images/68.jpg",
+      "date": "2026-12-20",
+      "status": "published"
+    },
+    {
+      "slug": "pre-launch-checklist",
+      "title": "外贸独立站上线前的 8 项检查清单",
+      "category": "运营技巧",
+      "excerpt": "域名解析、HTTPS、移动端、支付与询盘表单、SEO 基础配置，上线前逐项核对避免返工。",
+      "content": "## 基础项\n\n- 域名 A 记录解析与 HTTPS 证书生效\n- 全站无混合内容（避免 HTTP 图片被浏览器拦截）\n- 404 页面与站点地图已配置\n\n## 转化项\n\n- 询盘表单或购物车可正常提交\n- 联系方式、WhatsApp、邮箱真实可用\n- 移动端导航与按钮点击区域正常\n\n## 性能项\n\n- 图片已压缩并使用懒加载\n- 首屏 LCP 控制在 2 秒以内\n\n按此清单逐项确认后，再正式投放广告，能减少大量无效推广花费。",
+      "cover": "assets/images/70.jpg",
+      "date": "2026-12-25",
+      "status": "published"
+    }
+  ],
+  "templates": [
+    {
+      "id": "71",
+      "code": "A193",
+      "code_num": 193,
+      "name": "生鲜农产品蔬菜肉蛋奶",
+      "title": "A193 生鲜农产品蔬菜肉蛋奶",
+      "tags": [
+        "食品生鲜"
+      ],
+      "img_local": "assets/images/71.jpg",
+      "demo": "https://woodmart.xtemos.com/vegetables/",
+      "enabled": 1
+    },
+    {
+      "id": "70",
+      "code": "A192",
+      "code_num": 192,
+      "name": "家居家具沙发桌椅床",
+      "title": "A192 家居家具沙发桌椅床",
+      "tags": [
+        "家居家具"
+      ],
+      "img_local": "assets/images/70.jpg",
+      "demo": "https://woodmart.xtemos.com/furniture2/",
+      "enabled": 1
+    },
+    {
+      "id": "69",
+      "code": "A191",
+      "code_num": 191,
+      "name": "服装服饰时尚时装",
+      "title": "A191 服装服饰时尚时装",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/69.jpg",
+      "demo": "https://woodmart.xtemos.com/fashion-2/",
+      "enabled": 1
+    },
+    {
+      "id": "68",
+      "code": "A190",
+      "code_num": 190,
+      "name": "化妆品美妆美容",
+      "title": "A190 化妆品美妆美容",
+      "tags": [
+        "美妆个护"
+      ],
+      "img_local": "assets/images/68.jpg",
+      "demo": "https://woodmart.xtemos.com/makeup/",
+      "enabled": 1
+    },
+    {
+      "id": "67",
+      "code": "A189",
+      "code_num": 189,
+      "name": "多品类通用商城大型综合商超电子家具",
+      "title": "A189 多品类通用商城大型综合商超电子家具",
+      "tags": [
+        "家居家具",
+        "数码电子",
+        "综合商城"
+      ],
+      "img_local": "assets/images/67.jpg",
+      "demo": "https://woodmart.xtemos.com/marketplace2/",
+      "enabled": 1
+    },
+    {
+      "id": "66",
+      "code": "A188",
+      "code_num": 188,
+      "name": "香水",
+      "title": "A188 香水",
+      "tags": [
+        "美妆个护"
+      ],
+      "img_local": "assets/images/66.jpg",
+      "demo": "https://woodmart.xtemos.com/perfumes/",
+      "enabled": 1
+    },
+    {
+      "id": "65",
+      "code": "A187",
+      "code_num": 187,
+      "name": "数码电子产品配件",
+      "title": "A187 数码电子产品配件",
+      "tags": [
+        "数码电子"
+      ],
+      "img_local": "assets/images/65.jpg",
+      "demo": "https://woodmart.xtemos.com/electronics-3/",
+      "enabled": 1
+    },
+    {
+      "id": "64",
+      "code": "A186",
+      "code_num": 186,
+      "name": "数码电子产品配件",
+      "title": "A186数码电子产品配件",
+      "tags": [
+        "数码电子"
+      ],
+      "img_local": "assets/images/64.jpg",
+      "demo": "https://woodmart.xtemos.com/mega-electronics/",
+      "enabled": 1
+    },
+    {
+      "id": "63",
+      "code": "A185",
+      "code_num": 185,
+      "name": "家装配件装修工具材料家具",
+      "title": "A185 家装配件装修工具材料家具",
+      "tags": [
+        "家居家具",
+        "数码电子"
+      ],
+      "img_local": "assets/images/63.jpg",
+      "demo": "https://woodmart.xtemos.com/megamarket/",
+      "enabled": 1
+    },
+    {
+      "id": "62",
+      "code": "A184",
+      "code_num": 184,
+      "name": "宠物用品猫粮狗粮宠物玩具",
+      "title": "A184 宠物用品猫粮狗粮宠物玩具",
+      "tags": [
+        "宠物用品",
+        "玩具礼品"
+      ],
+      "img_local": "assets/images/62.jpg",
+      "demo": "https://woodmart.xtemos.com/pets/",
+      "enabled": 1
+    },
+    {
+      "id": "61",
+      "code": "A183",
+      "code_num": 183,
+      "name": "陶艺陶瓷手工艺",
+      "title": "A183 陶艺陶瓷手工艺",
+      "tags": [
+        "家居家具",
+        "玩具礼品"
+      ],
+      "img_local": "assets/images/61.jpg",
+      "demo": "https://woodmart.xtemos.com/pottery/",
+      "enabled": 1
+    },
+    {
+      "id": "60",
+      "code": "A182",
+      "code_num": 182,
+      "name": "儿童衣服婴儿宝宝服装",
+      "title": "A182 儿童衣服婴儿宝宝服装",
+      "tags": [
+        "服装",
+        "母婴儿童"
+      ],
+      "img_local": "assets/images/60.jpg",
+      "demo": "https://woodmart.xtemos.com/kids/",
+      "enabled": 1
+    },
+    {
+      "id": "59",
+      "code": "A181",
+      "code_num": 181,
+      "name": "家具装饰家具",
+      "title": "A181 家具装饰家具",
+      "tags": [
+        "家居家具"
+      ],
+      "img_local": "assets/images/59.jpg",
+      "demo": "https://woodmart.xtemos.com/demo-decor/demo/decor/",
+      "enabled": 1
+    },
+    {
+      "id": "58",
+      "code": "A180",
+      "code_num": 180,
+      "name": "手表",
+      "title": "A180 手表",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/58.jpg",
+      "demo": "https://woodmart.xtemos.com/demo-watches/demo/watch/",
+      "enabled": 1
+    },
+    {
+      "id": "57",
+      "code": "A179",
+      "code_num": 179,
+      "name": "体育健身",
+      "title": "A179 体育健身",
+      "tags": [
+        "运动户外"
+      ],
+      "img_local": "assets/images/57.jpg",
+      "demo": "https://woodmart.xtemos.com/demo-sport/demo/sport/#/demo/sport/",
+      "enabled": 1
+    },
+    {
+      "id": "56",
+      "code": "A178",
+      "code_num": 178,
+      "name": "儿童玩具",
+      "title": "A178 儿童玩具",
+      "tags": [
+        "母婴儿童",
+        "玩具礼品"
+      ],
+      "img_local": "assets/images/56.jpg",
+      "demo": "https://woodmart.xtemos.com/demo-toys/demo/toys/",
+      "enabled": 1
+    },
+    {
+      "id": "55",
+      "code": "A177",
+      "code_num": 177,
+      "name": "服装服饰衣服",
+      "title": "A177 服装服饰衣服",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/55.jpg",
+      "demo": "https://websitedemos.net/clothing-store-02/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "54",
+      "code": "A176",
+      "code_num": 176,
+      "name": "服装服饰衣服",
+      "title": "A176 服装服饰衣服",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/54.jpg",
+      "demo": "https://websitedemos.net/clothing-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "53",
+      "code": "A175",
+      "code_num": 175,
+      "name": "服装T恤衣服",
+      "title": "A175 服装T恤衣服",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/53.jpg",
+      "demo": "https://websitedemos.net/t-shirts-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "52",
+      "code": "A174",
+      "code_num": 174,
+      "name": "服装衣服女装",
+      "title": "A174 服装衣服女装",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/52.jpg",
+      "demo": "https://websitedemos.net/fashion-designer-boutique-02/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "51",
+      "code": "A173",
+      "code_num": 173,
+      "name": "儿童玩具",
+      "title": "A173 儿童玩具",
+      "tags": [
+        "母婴儿童",
+        "玩具礼品"
+      ],
+      "img_local": "assets/images/51.jpg",
+      "demo": "https://mygoalthemes.com/demo/bobby/",
+      "enabled": 1
+    },
+    {
+      "id": "50",
+      "code": "A172",
+      "code_num": 172,
+      "name": "服装服饰衣服",
+      "title": "A172 服装服饰衣服",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/50.png",
+      "demo": "https://mygoalthemes.com/demo/azuri/",
+      "enabled": 1
+    },
+    {
+      "id": "41",
+      "code": "A169",
+      "code_num": 169,
+      "name": "油画画家艺术家",
+      "title": "A169 油画画家艺术家",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/41.jpg",
+      "demo": "https://websitedemos.net/painter-artist-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "38",
+      "code": "A166",
+      "code_num": 166,
+      "name": "珠宝首饰戒指耳环",
+      "title": "A166 珠宝首饰戒指耳环",
+      "tags": [
+        "珠宝饰品"
+      ],
+      "img_local": "assets/images/38.jpg",
+      "demo": "https://websitedemos.net/jewellery-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "36",
+      "code": "A164",
+      "code_num": 164,
+      "name": "品牌鞋外贸独立站模板",
+      "title": "A164 品牌鞋外贸独立站模板",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/36.jpg",
+      "demo": "https://websitedemos.net/shoe-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "35",
+      "code": "A163",
+      "code_num": 163,
+      "name": "桌子椅子桌椅家具产品",
+      "title": "A163 桌子椅子桌椅家具产品",
+      "tags": [
+        "家居家具"
+      ],
+      "img_local": "assets/images/35.jpg",
+      "demo": "https://websitedemos.net/furniture-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "34",
+      "code": "A162",
+      "code_num": 162,
+      "name": "盆栽花木盆景室内植物",
+      "title": "A162 盆栽花木盆景室内植物",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/34.jpg",
+      "demo": "https://websitedemos.net/plant-shop-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "33",
+      "code": "A161",
+      "code_num": 161,
+      "name": "礼品礼物",
+      "title": "A161 礼品礼物",
+      "tags": [
+        "玩具礼品"
+      ],
+      "img_local": "assets/images/33.jpg",
+      "demo": "https://websitedemos.net/gift-shop-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "31",
+      "code": "A159",
+      "code_num": 159,
+      "name": "美容护肤产品外贸独立站模板",
+      "title": "A159 美容护肤产品外贸独立站模板",
+      "tags": [
+        "美妆个护"
+      ],
+      "img_local": "assets/images/31.jpg",
+      "demo": "https://websitedemos.net/beauty-products-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "30",
+      "code": "A158",
+      "code_num": 158,
+      "name": "宝宝用品玩具",
+      "title": "A158 宝宝用品玩具",
+      "tags": [
+        "母婴儿童",
+        "玩具礼品"
+      ],
+      "img_local": "assets/images/30.jpg",
+      "demo": "https://websitedemos.net/baby-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "29",
+      "code": "A157",
+      "code_num": 157,
+      "name": "户外设备运动用品外贸模板",
+      "title": "A157 户外设备运动用品外贸模板",
+      "tags": [
+        "运动户外"
+      ],
+      "img_local": "assets/images/29.jpg",
+      "demo": "https://websitedemos.net/sports-wear-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "28",
+      "code": "A156",
+      "code_num": 156,
+      "name": "家具家居用品",
+      "title": "A156 家具家居用品",
+      "tags": [
+        "家居家具"
+      ],
+      "img_local": "assets/images/28.jpg",
+      "demo": "https://websitedemos.net/home-decor-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "27",
+      "code": "A155",
+      "code_num": 155,
+      "name": "办公桌椅外贸独立站模板",
+      "title": "A155 办公桌椅外贸独立站模板",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/27.png",
+      "demo": "https://websitedemos.net/office-furniture-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "26",
+      "code": "A154",
+      "code_num": 154,
+      "name": "香水香氛",
+      "title": "A154 香水香氛",
+      "tags": [
+        "美妆个护"
+      ],
+      "img_local": "assets/images/26.png",
+      "demo": "https://websitedemos.net/inessa-perfumes-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "25",
+      "code": "A153",
+      "code_num": 153,
+      "name": "台灯LED灯外贸独立站模板",
+      "title": "A153 台灯LED灯外贸独立站模板",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/25.png",
+      "demo": "https://websitedemos.net/furniture-shop-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "24",
+      "code": "A152",
+      "code_num": 152,
+      "name": "电动车外贸独立站模板",
+      "title": "A152 电动车外贸独立站模板",
+      "tags": [
+        "综合商城"
+      ],
+      "img_local": "assets/images/24.png",
+      "demo": "https://websitedemos.net/electric-scooter-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "23",
+      "code": "A151",
+      "code_num": 151,
+      "name": "运动休闲鞋外贸独立站模板",
+      "title": "A151 运动休闲鞋外贸独立站模板",
+      "tags": [
+        "运动户外"
+      ],
+      "img_local": "assets/images/23.png",
+      "demo": "https://websitedemos.net/recycled-shoe-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "22",
+      "code": "A150",
+      "code_num": 150,
+      "name": "珠宝首饰戒指耳环",
+      "title": "A150 珠宝首饰戒指耳环",
+      "tags": [
+        "珠宝饰品"
+      ],
+      "img_local": "assets/images/22.png",
+      "demo": "https://websitedemos.net/blingg-jewelry-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "21",
+      "code": "A148",
+      "code_num": 148,
+      "name": "眼镜用品外贸独立站模板",
+      "title": "A148 眼镜用品外贸独立站模板",
+      "tags": [
+        "珠宝饰品"
+      ],
+      "img_local": "assets/images/21.png",
+      "demo": "https://websitedemos.net/eyewear-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "20",
+      "code": "A147",
+      "code_num": 147,
+      "name": "服装箱包外贸独立站模板",
+      "title": "A147 服装箱包外贸独立站模板",
+      "tags": [
+        "服装"
+      ],
+      "img_local": "assets/images/20.png",
+      "demo": "https://websitedemos.net/brandstore-02/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "19",
+      "code": "A146",
+      "code_num": 146,
+      "name": "美容护肤用品美妆",
+      "title": "A146 美容护肤用品美妆",
+      "tags": [
+        "美妆个护"
+      ],
+      "img_local": "assets/images/19.png",
+      "demo": "https://websitedemos.net/be-bold-beauty-store-04/?customize=template",
+      "enabled": 1
+    },
+    {
+      "id": "18",
+      "code": "A145",
+      "code_num": 145,
+      "name": "珠宝首饰外贸独立站模板",
+      "title": "A145 珠宝首饰外贸独立站模板",
+      "tags": [
+        "珠宝饰品"
+      ],
+      "img_local": "assets/images/18.png",
+      "demo": "https://websitedemos.net/jewellery-store-04/?customize=template",
+      "enabled": 1
+    }
+  ],
+  "media": [],
+  "admin": {
+    "username": "admin",
+    "password_hash": "f8e866c2924a46f5bc2b9cf3107b6ec61921fe52140d4f1d399cb6aa308c2085",
+    "hint": "初始密码 Huben@2026，首次登录后请修改"
+  }
+}

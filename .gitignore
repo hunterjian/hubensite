@@ -3,3 +3,5 @@ admin/.htpasswd
 *.zip
 
 # Cloudflare Pages auto-deploy verification
+
+# auto-build check 2

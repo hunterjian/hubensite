@@ -1,0 +1,51 @@
+name: Ensure Cloudflare Pages deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ensure-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Retry queued Pages deployment
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: 7307ae1b6f9ba23163a32a0a7f3a59e3
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PYEOF'
+          import os, json, time, urllib.request
+
+          token = os.environ["CF_API_TOKEN"]
+          acc = os.environ["CF_ACCOUNT_ID"]
+          sha = os.environ["COMMIT_SHA"]
+          base = f"https://api.cloudflare.com/client/v4/accounts/{acc}/pages/projects/hubensite/deployments"
+          headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+
+          def api(url, method="GET", body=None):
+              req = urllib.request.Request(url, data=body, method=method, headers=headers)
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return json.load(resp)
+
+          for i in range(30):
+              deployments = api(base)["result"]
+              match = next((d for d in deployments
+                            if (d.get("deployment_trigger") or {}).get("metadata", {}).get("commit_hash") == sha), None)
+              if match:
+                  stage = match.get("latest_stage") or {}
+                  status = stage.get("status")
+                  print(f"[{i}] deployment {match['id'][:8]} stage={stage.get('name')} status={status}", flush=True)
+                  if status == "success":
+                      print("Deployment succeeded.", flush=True)
+                      raise SystemExit(0)
+                  if status == "failed":
+                      raise SystemExit("Cloudflare Pages build failed")
+                  if status == "idle":
+                      res = api(f"{base}/{match['id']}/retry", "POST", b"{}")
+                      print(f"[{i}] triggered retry: {res.get('success')}", flush=True)
+              time.sleep(8)
+          raise SystemExit("Timed out waiting for Cloudflare Pages deployment")
+          PYEOF
